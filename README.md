@@ -1,7 +1,5 @@
 # Agentic Skills
 
-A collection of [Claude Code](https://claude.com/claude-code) agentic skills. Each skill lives on its own branch (not on `main`), so it can be developed and versioned independently. This `main` branch is just the index.
-
 ## Skills
 
 | Skill | Branch | Description |
