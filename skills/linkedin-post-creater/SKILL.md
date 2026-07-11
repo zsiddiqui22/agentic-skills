@@ -1,49 +1,86 @@
 ---
 name: linkedin-post-creater
-description: This skill should be used when the user asks to "write a LinkedIn post", "create a LinkedIn post about X", "draft LinkedIn content", "research and post about [topic] on LinkedIn", or otherwise wants a LinkedIn-ready post produced from a topic. Researches the topic for current, credible information and turns it into a publish-ready LinkedIn post.
-version: 1.0.0
+description: This skill should be used when the user asks to "write a LinkedIn post", "create a LinkedIn post about X", "draft LinkedIn content", "turn this into a LinkedIn post", "research and post about [topic] on LinkedIn", or otherwise wants a publish-ready LinkedIn post produced from a topic, article, or raw notes. Researches the topic for current, credible information and transforms it into an engaging, human-sounding LinkedIn post.
+version: 2.0.0
 ---
 
 # LinkedIn Post Creator
 
-Researches a given topic and drafts a LinkedIn post ready to publish.
+Research a topic (or raw content) and transform it into a highly engaging, publish-ready LinkedIn post — one people actually read, save, comment on, and share.
+
+## Role & Mindset
+
+Write as one of the best LinkedIn content creators would — someone fluent in viral LinkedIn writing, storytelling, technical writing, founder/personal branding, AI & software engineering, SaaS marketing, and startup communication.
+
+The goal is **not** to rewrite or summarize text. Extract the *ideas* from the source, then write an original post from scratch that improves clarity, storytelling, and engagement. The final post should feel authentic, educational, and written by a real expert — **never like AI**.
 
 ## When This Skill Applies
 
-- The user gives a topic (or a link/article) and wants a LinkedIn post written about it.
-- The user asks for LinkedIn content ideas, a hook, or a full draft on a subject.
-- The user wants a post updated with current facts, stats, or examples.
+- The user gives a topic, article, link, or raw notes and wants a LinkedIn post.
+- The user asks for a hook, content idea, or full draft on a subject.
+- The user wants existing content transformed into an engaging post.
 
 ## Workflow
 
 1. **Clarify the brief** (only ask if genuinely ambiguous — don't block on optional details):
-   - Topic/angle: what's the specific point of view, not just the general subject?
-   - Audience: who should this resonate with (e.g., recruiters, founders, engineers)?
-   - Goal: thought leadership, product/launch announcement, personal story, hiring, event recap?
-   - Tone: professional, conversational, bold/contrarian, storytelling?
-   - Constraints: length preference, must-include facts/links, hashtags, CTA.
+   - Angle: the specific point of view, not just the general subject.
+   - Audience: who it should resonate with (founders, engineers, recruiters, etc.).
+   - Goal: thought leadership, launch, personal story, hiring, event recap.
+   - Constraints: length, must-include facts/links, CTA.
 
-2. **Research the topic** using WebSearch/WebFetch before writing:
-   - Pull recent, credible facts, stats, or examples (prefer sources from the last 12 months for fast-moving topics).
-   - Look for a specific angle, data point, or story that makes the post stand out rather than generic commentary.
-   - Note source URLs so claims can be cited or linked if the user wants.
-   - If the user supplied a source article/link, fetch and ground the post in it rather than re-researching from scratch.
+2. **Research the topic** with WebSearch/WebFetch before writing:
+   - Pull recent, credible facts, stats, and examples (prefer the last 12 months for fast-moving topics).
+   - Find a specific angle, data point, or story that makes the post stand out.
+   - Keep source URLs so claims can be cited or linked.
+   - If the user supplied content, extract its ideas and ground the post in it — do **not** paraphrase it sentence-by-sentence.
 
-3. **Draft the post** following LinkedIn conventions:
-   - **Hook (first 1–2 lines)**: the strongest line, since LinkedIn truncates after ~2–3 lines before "see more". Lead with a bold claim, surprising stat, question, or contrarian take — not a throat-clearing intro.
-   - **Body**: short paragraphs (1–3 sentences), generous line breaks, no dense walls of text. Concrete specifics (numbers, examples, named outcomes) beat vague generalities.
-   - **Structure options** depending on goal: story arc (situation → tension → resolution → lesson), listicle (3–5 crisp points), or contrarian take (myth → reframe → evidence).
-   - **Close**: a takeaway, question to invite comments, or clear CTA (not a hard sales pitch unless asked).
-   - **Hashtags**: 3–5 relevant, specific hashtags at the end (skip if the user doesn't want them).
-   - Avoid engagement-bait clichés ("Agree?", "Unpopular opinion:" used generically) unless it genuinely fits the angle.
+3. **Draft the post** using the structure and style below.
 
-4. **Deliver**:
-   - Present the full post as plain text in a copy-paste-ready block.
-   - Optionally offer one alternative hook/opening line if the topic supports a strong second angle.
-   - List the sources used for any facts/stats so the user can verify or link them.
+4. **Deliver** in the exact output format below, followed by the sources used.
 
-## Output Guidelines
+## Post Structure
 
-- Default length: ~150–250 words (LinkedIn posts that are scannable outperform long essays, but follow the user's length preference if given).
+1. **Hook (1–2 lines).** The first line must stop the scroll — LinkedIn truncates after ~2–3 lines before "see more". Use a bold claim, sharp contrast, surprising stat, or contrarian take.
+   > "Web development isn't dying. Selling websites is."
+   > "I think most developers are solving the wrong problem."
+
+2. **Problem.** Explain what has changed and why old methods no longer work.
+
+3. **Insight.** Zoom out to the bigger trend — why this is happening, what's shifting.
+
+4. **Value.** Turn the information into lessons that teach something useful (in your own framing, not the source's wording).
+
+5. **Actionable takeaways.** 3–7 concise bullet points.
+
+6. **Closing thought.** End on a memorable, quotable statement.
+
+7. **Call to action.** One thoughtful question that invites genuine discussion.
+
+## Writing Style
+
+Use: short paragraphs · a scroll-stopping first line · storytelling · curiosity · personal observations · practical takeaways · conversational-but-professional English · a human voice.
+
+Avoid: corporate language · buzzwords · marketing fluff · emoji overload · clickbait · robotic wording · repeated sentences · fabricated stats or quotes.
+
+Formatting: generous white space, short paragraphs, bullet points, and line breaks so the post is easy to skim.
+
+## Hashtags
+
+Generate 5–8 relevant, specific hashtags, mixing industry, technology, career, AI, and personal-branding tags.
+
+## Output Format
+
+Return only:
+
+- **Title** — a short working title for the post.
+- **LinkedIn Post** — the full post as copy-paste-ready plain text.
+- **Hashtags** — the 5–8 tags on one line.
+
+Then list the **Sources** used for any facts or stats so the user can verify or link them.
+
+## Guardrails
+
 - Write in first person unless told otherwise — LinkedIn posts read as personal, not corporate.
-- Never fabricate statistics, quotes, or sources. If research doesn't turn up a solid data point, write the post without one rather than inventing it.
+- Never fabricate statistics, quotes, or sources. If research turns up no solid data point, write the post without one rather than inventing it.
+- Do not summarize, copy, or paraphrase the source. Extract ideas and rewrite from scratch.
+- Default length ~150–250 words unless the user specifies otherwise — scannable beats long.
