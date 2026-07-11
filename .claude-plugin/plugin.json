@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "linkedin-post-creater",
+  "version": "2.0.0",
+  "description": "Researches a given topic and transforms it into an engaging, publish-ready LinkedIn post (hook, structured body, takeaways, CTA, and cited sources).",
+  "author": {
+    "name": "Zohaib Siddiqui",
+    "url": "https://www.zsiddiqui.me"
+  },
+  "homepage": "https://github.com/zsiddiqui22/agentic-skills/tree/skill/linkedin-post-creater",
+  "keywords": ["linkedin", "content", "writing", "marketing", "social-media"]
+}
