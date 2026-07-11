@@ -45,3 +45,7 @@ with open("skills/linkedin-post-creater/SKILL.md") as f:
 - **Sources** — links behind any facts or stats
 
 > The full skill definition lives on the [`skill/linkedin-post-creater`](https://github.com/zsiddiqui22/agentic-skills/tree/skill/linkedin-post-creater) branch.
+
+## Author
+
+Zohaib Siddiqui — [www.zsiddiqui.me](https://www.zsiddiqui.me)
