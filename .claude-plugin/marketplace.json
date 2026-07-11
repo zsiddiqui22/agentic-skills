@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentic-skills",
+  "description": "A marketplace of agentic skills, each maintained on its own branch.",
+  "owner": {
+    "name": "Zohaib Siddiqui",
+    "url": "https://www.zsiddiqui.me"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-post-creater",
+      "description": "Researches a given topic and transforms it into an engaging, publish-ready LinkedIn post (hook, structured body, takeaways, CTA, and cited sources).",
+      "author": {
+        "name": "Zohaib Siddiqui",
+        "url": "https://www.zsiddiqui.me"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zsiddiqui22/agentic-skills.git",
+        "path": ".",
+        "ref": "skill/linkedin-post-creater"
+      },
+      "homepage": "https://github.com/zsiddiqui22/agentic-skills/tree/skill/linkedin-post-creater"
+    }
+  ]
+}
